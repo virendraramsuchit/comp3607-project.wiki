@@ -1,6 +1,6 @@
 **Team Information:**<br>
 Group #:26 <br>
-Members: 
+Members:<br>
 Sadiyah Babwah (816039331) <br>
 Cathreena Paul (816044137) <br>
 Virendra Ramsuchit (816039728) <br> <br>
