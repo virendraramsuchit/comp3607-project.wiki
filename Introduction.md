@@ -1,5 +1,5 @@
 ## **Team Information:**<br>
-Group #:26 <br>
+**Group Number: 26** <br>
 Members:<br>
 * Sadiyah Babwah (816039331) <br>
 * Cathreena Paul (816044137) <br>
@@ -20,7 +20,7 @@ Cathreena:<br>
 * Contribution: Data collection: Edits, Compilation and Execution.<br>
 * Classes: EditPoller, EditCalculator, EditEvent, CompileTracker, CompileEvent, ExecutionListener, ExecutionEvent, ActivityTracker, ClassTracker, PackageTracker, TypingListener, ActivityEvent. <br>
 
-##  **Scope Objectives:**<br><br>
+##  **Scope Objectives:**<br>
 * The plugin will:<br>
 ->Track the project lifecycle: record when a project is opened, closed, created or deleted, and how long it was open.<br>
 ->Track the class lifecycle: record when a class is created, changed, renamed or deleted, whether in BlueJ or directly in the project folder.<br>
@@ -35,7 +35,7 @@ Cathreena:<br>
 ->Capture the type or message of runtime exceptions, or console output.<br>
 ->Record javac error codes, a student ID, or send data anywhere outside the student's computer.<br><br>
 
-## **Project Purpose:**<br><br>
+## **Project Purpose:**<br>
 The telemetry this plugin collects and shows the process behind the output of a student's final code, it shows how often the student compiled, which kinds of errors they hit and fixed, which methods failed when run, and how their time was split between active work and idle time. The plugin collects this without changing the student's code or how they use BlueJ.<br><br>
 
 ## **Session Outputs Generated:**<br>
