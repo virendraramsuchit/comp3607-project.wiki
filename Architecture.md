@@ -1,10 +1,10 @@
-**Section 1: One paragraph System Overview**
+##  Section 1: One paragraph System Overview
 
 The Telemetry Tracker Extension is a BlueJ extension developed with the `bluej.extensions2` API. It runs in the background and records how students use the IDE. This includes their editing, compiling and program execution activities, as well as changes they make to projects and classes, such as creating, renaming, modifying or deleting them. It also tracks the amount of time students spend actively typing and the time they spend idle.
 Each recorded activity is converted into a timestamped `TelemetryEvent` and sent to a central `EventSink` for storage. The `FileEventSink` manages this process by keeping the events in memory and appending them to a plain-text log file. It also updates a JSON report each time a new event is received. Once the extension is closed, a PDF summary of the session is generated.
 BlueJ interacts directly with the `TelemetryExtension` class, which then hands control over to `TelemetryFacade`. The facade is responsible for creating and setting up the different collectors and making sure they are properly connected. This keeps the setup process in one place and means the individual classes do not have to worry about the order in which the collectors are started.
 
-**Section 2: Component Diagram**
+## Section 2: Component Diagram
 
 ```mermaid
 flowchart TB
@@ -100,7 +100,7 @@ flowchart TB
     JSON --> FILES
     PDF --> FILES
 ```
-**Section 3: Component Responsibility Table**
+## Section 3: Component Responsibility Table
 
 | Component | Layer | Responsibility |
 |---|---|---|
@@ -127,7 +127,7 @@ flowchart TB
 | JsonReportStrategy | Report | Converts all recorded events and a summary of the session into JSON and saves them to `telemetry-output.json`. |
 | PdfReportStrategy | Report | Collects information from the events and uses Apache PDFBox to generate a one-page summary in `telemetry-report.pdf`. |
 
-**Section 4: Data Flow Narrative**
+## Section 4: Data Flow Narrative
 
 **Start-up**
 
@@ -151,7 +151,7 @@ The `FileEventSink.record` method is synchronized so that events can be handled 
 
 When BlueJ calls `terminate`, the facade's `stop()` method handles the shutdown process. It first stops the edit poller, then calls `LifecycleCollector.shutdown()`. This unregisters the listeners, closes the watcher and records a `PROJECT_CLOSED` event with the reason `session-end` for any projects that are still open. Finally, the facade calls `sink.exportPdf()`, which uses `PdfReportStrategy` to generate the summary report.
 
-**Section 5: Layering & Dependency Direction **
+## Section 5: Layering & Dependency Direction
 
 ```mermaid
 flowchart TB
@@ -176,7 +176,7 @@ Dependencies flow in one direction, following a few rules:
 **The event model is independent**. Event classes simply hold data and do not depend on collectors or sinks.
 **Reporting works directly with the event model**. Report strategies read events through `TelemetryEvent` and its concrete subclasses. They do not need to interact with the collectors.
 
-**Section 6: Extension points**
+## Section 6: Extension points
 
 | To add... | What to do | Other changes needed |
 |---|---|---|
