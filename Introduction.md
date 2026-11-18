@@ -1,4 +1,4 @@
-**Team Information:**<br>
+## **Team Information:**<br>
 Group #:26 <br>
 Members:<br>
 Sadiyah Babwah (816039331) <br>
