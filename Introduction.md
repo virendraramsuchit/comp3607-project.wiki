@@ -1,10 +1,10 @@
-**Team Information:**<br>
+# **Team Information:**<br>
 Group #:26 <br>
 Members: Sadiyah Babwah (816039331) <br>
-&emsp;&emsp; Cathreena Paul (816044137) <br>
-&emsp;&emsp; Virendra Ramsuchit (816039728) <br> <br>
+>&emsp;&emsp; Cathreena Paul (816044137) <br>
+>&emsp;&emsp; Virendra Ramsuchit (816039728) <br> <br>
 
-**Member Roles:** <br>
+##  **Member Roles:** <br>
 Sadiyah:<br>
 Contribution: Design and built lifecycle tracking. <br>
 Classes: LifecycleCollector, ProjectTracker, ProjectWatcher, SourceFiles, NewProjectHeuristic, LifecycleSink, LifecycleEvent, LifecycleEventType. <br>
@@ -19,7 +19,7 @@ Cathreena:<br>
 Contribution: Data collection: Edits, Compilation and Execution.<br>
 Classes: EditPoller, EditCalculator, EditEvent, CompileTracker, CompileEvent, ExecutionListener, ExecutionEvent, ActivityTracker, ClassTracker, PackageTracker, TypingListener, ActivityEvent. <br>
 
-**Scope Objectives:**<br><br>
+##  **Scope Objectives:**<br><br>
 The plugin will:<br>
 ->Track the project lifecycle: record when a project is opened, closed, created or deleted, and how long it was open.<br>
 ->Track the class lifecycle: record when a class is created, changed, renamed or deleted, whether in BlueJ or directly in the project folder.<br>
@@ -34,10 +34,10 @@ The plugin will not:<br>
 ->Capture the type or message of runtime exceptions, or console output.<br>
 ->Record javac error codes, a student ID, or send data anywhere outside the student's computer.<br><br>
 
-**Project Purpose:**<br><br>
+## **Project Purpose:**<br><br>
 The telemetry this plugin collects and shows the process behind the output of a student's final code, it shows how often the student compiled, which kinds of errors they hit and fixed, which methods failed when run, and how their time was split between active work and idle time. The plugin collects this without changing the student's code or how they use BlueJ.<br><br>
 
-**Session Outputs Generated:**<br>
+## **Session Outputs Generated:**<br>
 1. telemetry-output.txt -> is written after every event with one line per event, in order.<br>
 2. telemetry-output.json -> is written after every event containing every event plus the session summary.<br>
 3. telemetry-report.pdf -> is written when blueJ closes containing the session report with tables and charts.<br>
